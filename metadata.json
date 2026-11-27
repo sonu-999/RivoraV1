@@ -1,0 +1,8 @@
+{
+  "name": "Rivora",
+  "description": "High-performance multi-network download manager with concurrent stream bonding, real-time throughput telemetry, and a 200-part liquid chunk matrix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
